@@ -51,8 +51,8 @@ function TrackQuoteModalShell({ onClose }: { onClose: () => void }) {
         aria-label="Close"
         onClick={onClose}
       />
-      <div className="relative z-10 max-h-[min(92vh,820px)] w-full max-w-2xl overflow-y-auto rounded-2xl shadow-2xl ring-1 ring-white/15 pointer-events-auto">
-        <Suspense fallback={<div className="rounded-2xl border border-white/10 bg-slate-950 px-8 py-16 text-center text-sm text-white/70">Loading…</div>}>
+      <div className="relative z-10 max-h-[min(92vh,820px)] w-full max-w-2xl overflow-y-auto rounded-2xl shadow-2xl pointer-events-auto">
+        <Suspense fallback={<div className="rounded-2xl border border-foreground/10 bg-background px-8 py-16 text-center text-sm text-foreground/70">Loading…</div>}>
           <TrackQuotePanel variant="modal" onClose={onClose} />
         </Suspense>
       </div>

@@ -41,19 +41,20 @@ export default function RegionalMarketsPage() {
     <article className="pb-20 pt-0">
       {/* Hero */}
       <section className={innerHeroGradientOuter}>
-        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_80%_50%_at_50%_-20%,rgba(59,130,246,0.15),transparent)]" />
+        {/* <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_80%_50%_at_50%_-20%,rgba(59,130,246,0.15),transparent)]" /> */}
         <div className={innerHeroGradientInner}>
-          <h1 className="text-3xl font-bold tracking-tight md:text-4xl lg:text-5xl">
+          <h1 className="text-4xl font-extrabold tracking-tight md:text-5xl lg:text-6xl">
             Regional Markets
           </h1>
-          <p className="mx-auto mt-4 max-w-5xl text-lg text-white/75 md:text-xl lg:whitespace-nowrap">
+          <p className="mx-auto mt-4 max-w-5xl text-lg text-foreground/75 md:text-xl lg:whitespace-nowrap">
             Serving 10+ countries across Africa with world-class water treatment coagulants.
           </p>
         </div>
+        <div className="absolute inset-x-0 bottom-0 h-px bg-gradient-to-r from-transparent via-blue-600/50 to-transparent" />
       </section>
 
       {/* Map + cards */}
-      <section className="container px-4 py-10 md:py-14">
+      <section className="container px-4 py-16 md:py-20">
         <RegionalMarketsMap markets={[...MARKETS]} />
 
         <div className="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">

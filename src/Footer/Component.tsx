@@ -202,6 +202,12 @@ export async function Footer() {
                     <span>{contact.adminEmail}</span>
                   </a>
                 )}
+                {contact?.hrEmail && (
+                  <a className={iconLink} href={`mailto:${contact.hrEmail}`}>
+                    <Mail className={iconClass} />
+                    <span>{contact.hrEmail}</span>
+                  </a>
+                )}
               </div>
             </div>
 

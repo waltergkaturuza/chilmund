@@ -110,23 +110,23 @@ export function TrackQuotePanel({ variant = 'page', initialTrackingId, onClose }
   }
 
   const inner = (
-    <div className="relative w-full max-w-2xl overflow-hidden rounded-2xl border border-white/10 bg-slate-900 shadow-2xl ring-1 ring-white/10">
+    <div className="relative w-full max-w-2xl overflow-hidden rounded-2xl border border-foreground/10 bg-background shadow-2xl ring-1 ring-foreground/10">
       {/* Page-style hero header — matches inner radial / product heroes (slate-950) */}
-      <div className="relative border-b border-white/10 bg-slate-950 px-6 pb-8 pt-10 sm:px-10 sm:pb-10 sm:pt-12">
+      <div className="relative border-b border-foreground/10 bg-background px-6 pb-8 pt-10 sm:px-10 sm:pb-10 sm:pt-12">
         {onClose && (
           <button
             type="button"
             onClick={onClose}
-            className="absolute right-4 top-4 flex size-10 items-center justify-center rounded-full border border-white/15 bg-white/5 text-white transition-colors hover:bg-white/10"
+            className="absolute right-4 top-4 flex size-10 items-center justify-center rounded-full border border-foreground/15 bg-foreground/5 text-foreground transition-colors hover:bg-foreground/10"
             aria-label="Close"
           >
             <X className="size-5" />
           </button>
         )}
-        <h1 id="track-quote-title" className="text-center text-3xl font-bold tracking-tight text-white sm:text-4xl">
+        <h1 id="track-quote-title" className="text-center text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
           Track Your Quote
         </h1>
-        <p className="mx-auto mt-4 max-w-xl text-center text-sm leading-relaxed text-white/75">
+        <p className="mx-auto mt-4 max-w-xl text-center text-sm leading-relaxed text-foreground/75">
           Enter your quote tracking ID for status updates. If we have shared a message or quotation PDF, it will
           appear here.
         </p>
@@ -147,13 +147,13 @@ export function TrackQuotePanel({ variant = 'page', initialTrackingId, onClose }
                 placeholder="e.g. CHM-260415-A1B2C3"
                 autoComplete="off"
                 spellCheck={false}
-                className="w-full rounded-xl border-2 border-blue-500/55 bg-slate-950/90 py-3.5 pl-11 pr-4 text-sm text-white placeholder:text-white/40 outline-none ring-0 transition-colors focus:border-blue-400 focus:bg-slate-950"
+                className="w-full rounded-xl border-2 border-blue-500/55 bg-background/90 py-3.5 pl-11 pr-4 text-sm text-foreground placeholder:text-foreground/40 outline-none ring-0 transition-colors focus:border-blue-400 focus:bg-background"
               />
             </div>
             <button
               type="submit"
               disabled={loading}
-              className="shrink-0 rounded-xl border border-blue-500/50 bg-blue-600 px-6 py-3.5 text-sm font-bold text-white shadow-md transition-colors hover:bg-blue-500 hover:border-blue-400 disabled:opacity-60 sm:min-w-[7.5rem]"
+              className="shrink-0 rounded-xl border border-blue-500/50 bg-blue-600 px-6 py-3.5 text-sm font-bold text-foreground shadow-md transition-colors hover:bg-blue-500 hover:border-blue-400 disabled:opacity-60 sm:min-w-[7.5rem]"
             >
               {loading ? <Loader2 className="mx-auto size-5 animate-spin" /> : 'Look up'}
             </button>
@@ -162,32 +162,32 @@ export function TrackQuotePanel({ variant = 'page', initialTrackingId, onClose }
         </form>
 
         {result?.found === false && (
-          <div className="mt-8 rounded-xl border border-blue-500/25 bg-slate-950/60 px-4 py-4 text-center text-sm text-white/90">
+          <div className="mt-8 rounded-xl border border-blue-500/25 bg-background/60 px-4 py-4 text-center text-sm text-foreground/90">
             No request found for that ID. Check the code we emailed you, or contact us below.
           </div>
         )}
 
         {result?.found && result.status && (
-          <div className="mt-8 rounded-xl border border-blue-500/25 bg-slate-950/60 px-5 py-5">
+          <div className="mt-8 rounded-xl border border-blue-500/25 bg-background/60 px-5 py-5">
             <p className="text-xs font-semibold uppercase tracking-wider text-blue-300/90">Status</p>
-            <p className="mt-1 text-lg font-bold text-white">
+            <p className="mt-1 text-lg font-bold text-foreground">
               {STATUS_COPY[result.status]?.title || result.status}
             </p>
-            <p className="mt-2 text-sm leading-relaxed text-white/80">
+            <p className="mt-2 text-sm leading-relaxed text-foreground/80">
               {(() => {
                 const custom = result.messageToClient?.trim()
                 if (custom)
-                  return <span className="block whitespace-pre-wrap text-white/90">{custom}</span>
+                  return <span className="block whitespace-pre-wrap text-foreground/90">{custom}</span>
                 return STATUS_COPY[result.status]?.detail || ''
               })()}
             </p>
             {result.trackingId && (
-              <p className="mt-4 font-mono text-sm text-white/90">
-                ID: <span className="font-semibold text-white">{result.trackingId}</span>
+              <p className="mt-4 font-mono text-sm text-foreground/90">
+                ID: <span className="font-semibold text-foreground">{result.trackingId}</span>
               </p>
             )}
             {result.submittedAt && (
-              <p className="mt-1 text-xs text-white/50">
+              <p className="mt-1 text-xs text-foreground/50">
                 Submitted{' '}
                 {new Date(result.submittedAt).toLocaleString('en-GB', {
                   day: 'numeric',
@@ -199,8 +199,8 @@ export function TrackQuotePanel({ variant = 'page', initialTrackingId, onClose }
               </p>
             )}
             {result.company && (
-              <p className="mt-3 text-sm text-white/65">
-                Company: <span className="text-white">{result.company}</span>
+              <p className="mt-3 text-sm text-foreground/65">
+                Company: <span className="text-foreground">{result.company}</span>
               </p>
             )}
 
@@ -214,7 +214,7 @@ export function TrackQuotePanel({ variant = 'page', initialTrackingId, onClose }
                         href={d.url}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="flex items-center gap-3 rounded-xl border border-blue-500/45 bg-blue-600 px-4 py-3 text-sm font-semibold text-white shadow-sm transition-colors hover:border-blue-400 hover:bg-blue-500"
+                        className="flex items-center gap-3 rounded-xl border border-blue-500/45 bg-blue-600 px-4 py-3 text-sm font-semibold text-foreground shadow-sm transition-colors hover:border-blue-400 hover:bg-blue-500"
                       >
                         <Download className="size-5 shrink-0 text-blue-100" aria-hidden />
                         <span className="min-w-0 flex-1 underline-offset-4 hover:underline">{d.label}</span>
@@ -228,7 +228,7 @@ export function TrackQuotePanel({ variant = 'page', initialTrackingId, onClose }
           </div>
         )}
 
-        <p className="mt-10 text-center text-sm text-white/70">
+        <p className="mt-10 text-center text-sm text-foreground/70">
           Lost your ID? Email{' '}
           <a
             href="mailto:sales@chilmund.co.zw"
@@ -242,7 +242,7 @@ export function TrackQuotePanel({ variant = 'page', initialTrackingId, onClose }
         <div className="mt-6 text-center">
           <button
             type="button"
-            className="inline-flex items-center gap-1.5 rounded-full border border-blue-500/50 bg-blue-600 px-6 py-2.5 text-sm font-semibold text-white shadow-sm transition-colors hover:border-blue-400 hover:bg-blue-500"
+            className="inline-flex items-center gap-1.5 rounded-full border border-blue-500/50 bg-blue-600 px-6 py-2.5 text-sm font-semibold text-foreground shadow-sm transition-colors hover:border-blue-400 hover:bg-blue-500"
             onClick={() => {
               onClose?.()
               router.push('/contact')
@@ -260,7 +260,7 @@ export function TrackQuotePanel({ variant = 'page', initialTrackingId, onClose }
   }
 
   return (
-    <div className="min-h-[calc(100vh-8rem)] bg-slate-950 px-4 py-10">
+    <div className="min-h-[calc(100vh-8rem)] bg-background px-4 py-16">
       <div className="mx-auto flex min-h-[60vh] max-w-4xl flex-col items-center justify-center">{inner}</div>
     </div>
   )

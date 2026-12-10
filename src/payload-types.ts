@@ -2553,6 +2553,7 @@ export interface CompanyContact {
   phoneBinduraTel?: string | null;
   salesEmail?: string | null;
   adminEmail?: string | null;
+  hrEmail?: string | null;
   /**
    * Digits only, country code, no + (e.g. 263783184726)
    */
@@ -2655,6 +2656,7 @@ export interface CompanyContactSelect<T extends boolean = true> {
   phoneBinduraTel?: T;
   salesEmail?: T;
   adminEmail?: T;
+  hrEmail?: T;
   whatsappNumber?: T;
   whatsappNumberSecondary?: T;
   whatsappPrefillMessage?: T;

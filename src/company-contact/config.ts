@@ -93,6 +93,12 @@ export const CompanyContact: GlobalConfig = {
               defaultValue: D.adminEmail,
             },
             {
+              name: 'hrEmail',
+              type: 'email',
+              label: 'HR email',
+              defaultValue: D.hrEmail,
+            },
+            {
               name: 'whatsappNumber',
               type: 'text',
               label: 'WhatsApp number',

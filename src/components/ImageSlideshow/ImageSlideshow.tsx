@@ -1,7 +1,8 @@
 'use client'
 
-import Image from 'next/image'
 import React, { useEffect, useState } from 'react'
+
+import { MediaImage as Image } from '@/components/MediaImage'
 
 import { cn } from '@/utilities/ui'
 

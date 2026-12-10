@@ -1,5 +1,6 @@
-import Image from 'next/image'
 import React from 'react'
+
+import { MediaImage as Image } from '@/components/MediaImage'
 
 import {
   CHILMUND_LOGO_ALT,

@@ -1,8 +1,9 @@
 import type { Metadata } from 'next'
 import configPromise from '@payload-config'
 import { getPayload } from 'payload'
-import Image from 'next/image'
 import Link from 'next/link'
+
+import { MediaImage as Image } from '@/components/MediaImage'
 import { notFound } from 'next/navigation'
 import React, { cache } from 'react'
 
@@ -86,7 +87,7 @@ export default async function ProductDetailPage({ params: paramsPromise }: Args)
             {product.category.replace(/-/g, ' ')}
           </p>
         ) : null}
-        <h1 className="mt-2 text-2xl font-bold tracking-tight text-slate-900 md:text-3xl">
+        <h1 className="mt-2 text-3xl font-extrabold tracking-tight text-slate-900 md:text-4xl">
           {product.title}
         </h1>
         {product.shortDescription ? (

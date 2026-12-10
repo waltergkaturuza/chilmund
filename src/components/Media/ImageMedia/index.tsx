@@ -2,8 +2,8 @@
 
 import type { StaticImageData } from 'next/image'
 
+import { MediaImage as NextImage } from '@/components/MediaImage'
 import { cn } from '@/utilities/ui'
-import NextImage from 'next/image'
 import React from 'react'
 
 import type { Props as MediaProps } from '../types'

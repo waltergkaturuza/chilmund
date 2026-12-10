@@ -1,7 +1,7 @@
 'use client'
 
+import { MediaImage as Image } from '@/components/MediaImage'
 import { cn } from '@/utilities/ui'
-import Image from 'next/image'
 import React from 'react'
 
 type Props = {

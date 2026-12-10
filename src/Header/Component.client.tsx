@@ -50,23 +50,13 @@ function HeaderThemeToggle({ darkHeader }: { darkHeader: boolean }) {
 export const HeaderClient: React.FC<HeaderClientProps> = ({ data }) => {
   const { openQuoteModal } = useQuoteModal()
   const router = useRouter()
-  const [theme, setTheme] = useState<string | null>(null)
+  const { theme, setTheme } = useTheme()
   const { headerTheme, setHeaderTheme } = useHeaderTheme()
   const pathname = usePathname()
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
   const navDrawerId = useId()
 
   const closeMobileMenu = useCallback(() => setMobileMenuOpen(false), [])
-
-  useEffect(() => {
-    setHeaderTheme(null)
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [pathname])
-
-  useEffect(() => {
-    if (headerTheme && headerTheme !== theme) setTheme(headerTheme)
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [headerTheme])
 
   useEffect(() => {
     closeMobileMenu()

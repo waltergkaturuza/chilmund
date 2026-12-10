@@ -1,5 +1,6 @@
-import Image from 'next/image'
 import React from 'react'
+
+import { MediaImage as Image } from '@/components/MediaImage'
 
 const SOLID_PRODUCTS_DIR = 'solid products'
 const LIQUID_PRODUCT_SRC = `/${encodeURIComponent('liquid product 2.jpeg')}`

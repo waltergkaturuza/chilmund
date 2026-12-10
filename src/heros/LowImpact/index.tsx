@@ -22,10 +22,11 @@ export const LowImpactHero: React.FC<LowImpactHeroProps> = ({
 
   if (summitHome) {
     return (
-      <section className="relative overflow-hidden bg-[linear-gradient(145deg,oklch(16%_0.045_250deg)_0%,oklch(20%_0.05_248deg)_45%,oklch(24%_0.055_245deg)_100%)] text-white">
+      // <section className="relative overflow-hidden bg-[linear-gradient(145deg,oklch(16%_0.045_250deg)_0%,oklch(20%_0.05_248deg)_45%,oklch(24%_0.055_245deg)_100%)] text-white">
+      <section className="relative overflow-hidden bg-background text-foreground">
         <div
           aria-hidden
-          className="pointer-events-none absolute inset-0 opacity-[0.07]"
+          className="pointer-events-none absolute inset-0 opacity-[0.05]"
           style={{
             backgroundImage: `url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='1'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")`,
           }}
@@ -39,7 +40,7 @@ export const LowImpactHero: React.FC<LowImpactHeroProps> = ({
               {children ||
                 (richText && (
                   <RichText
-                    className="mb-0 prose-headings:font-bold prose-headings:tracking-tight prose-headings:text-white prose-p:text-pretty prose-p:leading-relaxed prose-p:text-white/85 prose-p:text-sm prose-strong:text-white prose-a:text-blue-500 prose-a:no-underline hover:prose-a:underline [&_h1]:text-justify [&_h1]:[text-align-last:left] [&_h1]:text-blue-400 [&_h1]:leading-[1.08] [&_h1]:text-[clamp(1.1rem,5vw,2.6rem)] [&_h2]:text-white/95 [&_h2]:text-[clamp(1.4rem,5vw,1.9rem)]"
+                    className="mb-0 prose-headings:font-extrabold prose-headings:tracking-tight prose-headings:text-foreground prose-p:text-pretty prose-p:leading-relaxed prose-p:text-foreground/85 prose-p:text-[clamp(1.0625rem,3.6vw,1.3rem)] prose-strong:text-foreground prose-a:text-blue-500 prose-a:no-underline hover:prose-a:underline [&_h1]:text-justify [&_h1]:[text-align-last:left] [&_h1]:text-blue-500 [&_h1]:dark:text-blue-400 [&_h1]:leading-[1.08] [&_h1]:text-[clamp(1.1rem,5vw,2.6rem)] [&_h2]:text-foreground/95 [&_h2]:text-[clamp(1.4rem,5vw,1.9rem)]"
                     data={richText}
                     enableGutter={false}
                   />
@@ -57,10 +58,10 @@ export const LowImpactHero: React.FC<LowImpactHeroProps> = ({
               )}
             </div>
             <div className="relative flex min-h-0 flex-col lg:col-span-6 lg:min-h-[min(520px,_62vh)]">
-              <div className="relative min-h-[220px] flex-1 overflow-hidden rounded-2xl border border-white/10 bg-slate-950 shadow-[0_28px_70px_-14px_rgba(0,0,0,0.5)] ring-1 ring-white/10 sm:min-h-[280px] lg:min-h-0">
+              <div className="relative min-h-[220px] flex-1 overflow-hidden rounded-2xl border border-foreground/10 bg-slate-950 shadow-[0_28px_70px_-14px_rgba(0,0,0,0.5)] ring-1 ring-foreground/10 sm:min-h-[280px] lg:min-h-0">
                 <HomeHeroSlideshow className="absolute inset-0 size-full" />
               </div>
-              <p className="mt-3 shrink-0 text-center text-[0.7rem] uppercase tracking-[0.12em] text-white/50 lg:text-right">
+              <p className="mt-3 shrink-0 text-center text-[0.7rem] uppercase tracking-[0.12em] text-foreground/50 lg:text-right">
                 Manufacturing campus — photo highlights
               </p>
             </div>

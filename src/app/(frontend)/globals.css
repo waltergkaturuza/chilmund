@@ -241,17 +241,17 @@ html[data-theme='light'] {
 
 .summit-hero-actions li:not(:first-child) [data-slot='button'] {
   border-width: 2px;
-  border-color: rgb(255 255 255 / 0.50);
+  /* border-color: rgb(255 255 255 / 0.50);
   background-color: rgb(255 255 255 / 0.10);
-  color: white;
+  color: white; */
   box-shadow: none;
   backdrop-filter: blur(4px);
 }
-.summit-hero-actions li:not(:first-child) [data-slot='button']:hover {
+/* .summit-hero-actions li:not(:first-child) [data-slot='button']:hover {
   border-color: rgb(255 255 255 / 0.80);
   background-color: rgb(255 255 255 / 0.20);
   color: white;
-}
+} */
 
 .summit-hero-actions li:first-child [data-slot='button'] {
   box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);

@@ -20,6 +20,7 @@ export const companyContactDefaultData = {
   phoneBinduraDisplay: '+263 66 2107 155 / 57',
   phoneBinduraTel: '+263662107155',
   adminEmail: 'admin@chilmund.co.zw',
+  hrEmail: 'hr@chilmund.co.zw',
   socialTwitter: '@chilmundchem',
   socialLinkedIn: 'Chilmund Chemicals Official',
   socialFacebook: 'Chilmund Chemicals',
