@@ -11,6 +11,7 @@ import * as migration_20260517_home_hero_copy from './20260517_home_hero_copy';
 import * as migration_20260603_home_hero_alum_spelled_out from './20260603_home_hero_alum_spelled_out';
 import * as migration_20260610_185908 from './20260610_185908';
 import * as migration_20260625_add_whatsapp_secondary from './20260625_add_whatsapp_secondary';
+import * as migration_20261215_add_hr_email from './20261215_add_hr_email';
 
 export const migrations = [
   {
@@ -77,5 +78,10 @@ export const migrations = [
     up: migration_20260625_add_whatsapp_secondary.up,
     down: migration_20260625_add_whatsapp_secondary.down,
     name: '20260625_add_whatsapp_secondary',
+  },
+  {
+    up: migration_20261215_add_hr_email.up,
+    down: migration_20261215_add_hr_email.down,
+    name: '20261215_add_hr_email',
   },
 ];
